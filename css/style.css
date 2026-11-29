@@ -372,6 +372,18 @@ section { padding: 80px 0; }
 
 .plan-card ul li::before { content: "・"; color: var(--color-accent); }
 
+.plan-direct-link {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin: -4px 0 0;
+}
+
+.plan-direct-link a {
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .menu-flow-note {
   text-align: center;
   color: var(--color-text-muted);
